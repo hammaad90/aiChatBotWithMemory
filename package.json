@@ -1,0 +1,27 @@
+{
+  "name": "aichatbotwithmemory",
+  "version": "1.0.0",
+  "description": "User  ↓ POST /chat (message)  ↓ Node.js Backend  ↓ LangChain Memory (previous messages)  ↓ LLM (OpenAI / Bedrock)  ↓ AI Response  ↓ Memory Updated  ↓ Response sent back to user",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/hammaad90/aiChatBotWithMemory.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/hammaad90/aiChatBotWithMemory/issues"
+  },
+  "homepage": "https://github.com/hammaad90/aiChatBotWithMemory#readme",
+  "dependencies": {
+    "@langchain/openai": "^1.2.7",
+    "dotenv": "^17.2.4",
+    "express": "^5.2.1",
+    "langchain": "^0.1.37",
+    "openai": "^6.19.0"
+  }
+}
